@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Strawberry Beauty Salon</title>
+    <link rel="stylesheet" href="{% static 'blog.css' %}">
+</head>
+
+<body>
+    <h1>🍓 Strawberry Beauty Salon</h1>
+    {% if user.is_authenticated %}
+    <a href="{% url 'post_new' %}">+ New Post</a>
+    {% endif %}
+    <p>Welcome to my beauty salon blog!</p>
+
+    {% block content %}
+    {% endblock %}
+</body>
+
+</html>
